@@ -1,7 +1,7 @@
 <div align="center">
   <h3 align="center">github-weekly-trends</h3>
   <p align="center">Get Github weekly trends, and output Issue in this repository.</p>
-  <a align="center" href="https://github.com/ivgtr/github-weeklyTrends/issues/477" target="_brank">Weekly GitHub Trending! (2026/12/08 ~ 2026/12/15)</a>
+  <a align="center" href="https://github.com/ivgtr/github-weeklyTrends/issues/478" target="_brank">Weekly GitHub Trending! (2026/12/14 ~ 2026/12/21)</a>
 </div>
 
 ## License
